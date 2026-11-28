@@ -153,8 +153,29 @@
       "metal": "silver",
       "url": "https://www.costco.com/p/-/10-oz-2026-sunshine-minting-america-250-buffalo-silver-round/4201031673",
       "productId": "4201031673"
+    },
+    {
+      "item": "1814002",
+      "name": "10 oz Silver Bar PAMP Lady of Liberty",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/10-oz-silver-bar-pamp-lady-of-liberty/4000292478",
+      "productId": "4000292478"
+    },
+    {
+      "item": "1887700",
+      "name": "2025 1 oz Canada Maple Leaf Gold Coin",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/2025-1-oz-canada-maple-leaf-gold-coin/4000317518",
+      "productId": "4000317518"
+    },
+    {
+      "item": "2026189",
+      "name": "2026 1 oz Canada Maple Leaf Gold Coin",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/2026-1-oz-canada-maple-leaf-gold-coin/4000431904",
+      "productId": "4000431904"
     }
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-11-28",
   "version": 1
 }
