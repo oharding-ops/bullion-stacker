@@ -174,8 +174,29 @@
       "metal": "gold",
       "url": "https://www.costco.com/p/-/2026-1-oz-canada-maple-leaf-gold-coin/4000431904",
       "productId": "4000431904"
+    },
+    {
+      "item": "2009921",
+      "name": "1 oz Gold Bar The Perth Mint Lunar Snake (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-the-perth-mint-lunar-snake-new-in-assay/4000425946",
+      "productId": "4000425946"
+    },
+    {
+      "item": "2047250",
+      "name": "10 oz Silver Round Sunshine Minting 250th Anniversary American Eagle",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/10-oz-silver-round-sunshine-minting-250th-anniversary-american-eagle/4000439552",
+      "productId": "4000439552"
+    },
+    {
+      "item": "2124029",
+      "name": "50 gram Gold Bar The Royal Mint Britannia (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/50-gram-gold-bar-the-royal-mint-britannia-new-in-assay/4201068096",
+      "productId": "4201068096"
     }
   ],
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "version": 1
 }
