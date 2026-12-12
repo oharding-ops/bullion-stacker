@@ -195,8 +195,57 @@
       "metal": "gold",
       "url": "https://www.costco.com/p/-/50-gram-gold-bar-the-royal-mint-britannia-new-in-assay/4201068096",
       "productId": "4201068096"
+    },
+    {
+      "item": "1796444",
+      "name": "100 Gram Gold Bar Rand Refinery (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/100-gram-gold-bar-rand-refinery-new-in-assay/4000239640",
+      "productId": "4000239640"
+    },
+    {
+      "item": "1844408",
+      "name": "1 oz Gold Bar PAMP Suisse Lunar Legends White Snake",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-pamp-suisse-lunar-legends-white-snake/4000298063",
+      "productId": "4000298063"
+    },
+    {
+      "item": "1997055",
+      "name": "1 oz Gold Bar The Perth Mint (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-the-perth-mint-new-in-assay/4000409820",
+      "productId": "4000409820"
+    },
+    {
+      "item": "2024411",
+      "name": "1 oz The Perth Mint Kangaroo Silver Bar, 20-count",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/1-oz-the-perth-mint-kangaroo-silver-bar,-20-count/4000427202",
+      "productId": "4000427202"
+    },
+    {
+      "item": "2135016",
+      "name": "100 gram Gold Bar The Perth Mint (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/100-gram-gold-bar-the-perth-mint-new-in-assay/4201073049",
+      "productId": "4201073049"
+    },
+    {
+      "item": "2135014",
+      "name": "50 gram Gold Bar The Perth Mint (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/50-gram-gold-bar-the-perth-mint-new-in-assay/4201073050",
+      "productId": "4201073050"
+    },
+    {
+      "item": "2135013",
+      "name": "1 oz Gold Bar The Perth Mint (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-the-perth-mint-new-in-assay/4201073051",
+      "productId": "4201073051"
     }
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "version": 1
 }
