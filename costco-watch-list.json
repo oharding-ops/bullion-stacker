@@ -244,8 +244,15 @@
       "metal": "gold",
       "url": "https://www.costco.com/p/-/1-oz-gold-bar-the-perth-mint-new-in-assay/4201073051",
       "productId": "4201073051"
+    },
+    {
+      "item": "1999612",
+      "name": "1 oz Gold Bar Argor Heraeus Origin Traced (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-argor-heraeus-origin-traced-new-in-assay/4000412455",
+      "productId": "4000412455"
     }
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "version": 1
 }
