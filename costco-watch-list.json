@@ -251,8 +251,99 @@
       "metal": "gold",
       "url": "https://www.costco.com/p/-/1-oz-gold-bar-argor-heraeus-origin-traced-new-in-assay/4000412455",
       "productId": "4000412455"
+    },
+    {
+      "item": "1768080",
+      "name": "1 oz Gold Bar Rand Refinery (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-rand-refinery-new-in-assay/4000202779",
+      "productId": "4000202779"
+    },
+    {
+      "item": "1778080",
+      "name": "1 oz Gold Bar PAMP Lunar Legends Azure Dragon (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-pamp-lunar-legends-azure-dragon-new-in-assay/4000219068",
+      "productId": "4000219068"
+    },
+    {
+      "item": "1789494",
+      "name": "2024 1 oz American Eagle Silver Coin, 20-count",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/2024-1-oz-american-eagle-silver-coin,-20-count/4000240592",
+      "productId": "4000240592"
+    },
+    {
+      "item": "1804545",
+      "name": "2024 1 oz American Eagle Gold Coin",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/2024-1-oz-american-eagle-gold-coin/4000250660",
+      "productId": "4000250660"
+    },
+    {
+      "item": "1814006",
+      "name": "2024 1 oz Canada Maple Leaf Gold Coin",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/2024-1-oz-canada-maple-leaf-gold-coin/4000255297",
+      "productId": "4000255297"
+    },
+    {
+      "item": "1844407",
+      "name": "1 oz Gold Bar PAMP Suisse Good Luck Koi Fish",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-pamp-suisse-good-luck-koi-fish/4000292465",
+      "productId": "4000292465"
+    },
+    {
+      "item": "1871333",
+      "name": "2024 1 oz Canada Maple Leaf Platinum Coin",
+      "metal": "platinum",
+      "url": "https://www.costco.com/p/-/2024-1-oz-canada-maple-leaf-platinum-coin/4000306347",
+      "productId": "4000306347"
+    },
+    {
+      "item": "1844409",
+      "name": "1 oz Gold Bar PAMP/Newmont Lady of Liberty (New in Assay)",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-pamp%2Fnewmont-lady-of-liberty-new-in-assay/4000315033",
+      "productId": "4000315033"
+    },
+    {
+      "item": "1929992",
+      "name": "1 oz Gold Bar PAMP Bald Eagle",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/1-oz-gold-bar-pamp-bald-eagle/4000353675",
+      "productId": "4000353675"
+    },
+    {
+      "item": "2090806",
+      "name": "1 oz PAMP USA Silver Round, 20-count",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/1-oz-pamp-usa-silver-round,-20-count/4201036078",
+      "productId": "4201036078"
+    },
+    {
+      "item": "2119791",
+      "name": "100 oz Sunshine Minting Silver Bar",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/100-oz-sunshine-minting-silver-bar/4201060189",
+      "productId": "4201060189"
+    },
+    {
+      "item": "2130957",
+      "name": "2027 The Royal Mint Sovereign 3 Gold Coin Proof Set",
+      "metal": "gold",
+      "url": "https://www.costco.com/p/-/2027-the-royal-mint-sovereign-3-gold-coin-proof-set/4201067041",
+      "productId": "4201067041"
+    },
+    {
+      "item": "2136239",
+      "name": "1 oz 2026 America 250 Bear Silver Round Tube of 20",
+      "metal": "silver",
+      "url": "https://www.costco.com/p/-/1-oz-2026-america-250-bear-silver-round-tube-of-20/4201073574",
+      "productId": "4201073574"
     }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "version": 1
 }
